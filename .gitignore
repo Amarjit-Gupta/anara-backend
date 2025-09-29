@@ -1,0 +1,15 @@
+# Node modules
+node_modules/
+
+# Environment variables (never push secrets!)
+config.env
+
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# IDE/editor-specific
+.vscode/
+*.swp
+.idea/
