@@ -29,6 +29,7 @@ const allowedOrigins = [
   "https://skills.anaraskills.org",
   "http://localhost:4000",
   "http://localhost:3000",
+  "http://localhost:3001",
   "https://donation.anaraskills.org",
 ];
 app.use(
