@@ -31,6 +31,7 @@ const allowedOrigins = [
   "http://localhost:3000",
   "http://localhost:3001",
   "https://donation.anaraskills.org",
+  "https://skillsuat.vercel.app"
 ];
 app.use(
   cors({
