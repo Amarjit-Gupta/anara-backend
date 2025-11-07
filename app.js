@@ -53,6 +53,11 @@ app.use(cookieParser());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+// for testing
+app.get("/test",(req,res)=>{
+  res.send("API Working...");
+});
+
 app.use("/api/v1/user", userRouter);
 app.use("/api/v1/volunteer", volunteerRouter);
 app.use("/api/v1/admin", adminRouter);
